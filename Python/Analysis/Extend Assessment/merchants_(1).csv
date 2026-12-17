@@ -1,0 +1,6 @@
+sortkey,name,createdat,enabled,approved,merchantcut,storetype
+"STORE::fd8f6538-a246-4fc8-b179-ca40fccfbb25","PowerMassagerPros",2024-08-13 23:00:31.000000,true,true,0.25,"Sports & Fitness Equipment"
+"STORE::780a27f2-578d-4455-818f-77b48453ffb9","ElectricSkatePark",2025-02-15 18:46:36.837000,true,true,0.20,"Sports & Fitness Equipment"
+"STORE::661964ec-5d06-4dea-bbb2-56d3b9817a98","FitnessWareables",2024-11-18 20:36:57.000000,true,true,0.30,"Sports & Fitness Equipment"
+"STORE::2399c6c4-23d6-4d10-8810-b294c8cb3359","SkateboardsUSA",2024-11-13 17:04:30.000000,true,true,0.30,"Sports & Fitness Equipment"
+"STORE::c18e4014-49ee-4f3d-8813-c7a9f2e407b9","DietTrackers",2025-04-16 21:00:40.719000,true,true,0.30,"Sports & Fitness Equipment"
